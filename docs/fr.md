@@ -202,3 +202,5 @@ Tout reste sur votre réseau : l'intégration ne parle qu'au LAN C.
 
 Apache-2.0. Logique du protocole portée depuis aiocomfoconnect (Michaël
 Arnauts, MIT) : voir `THIRD_PARTY_NOTICES.md`.
+
+Zehnder et son logo sont des marques de Zehnder Group AG. Cette intégration est non officielle, sans lien avec Zehnder Group AG ni approuvée par Zehnder Group AG.

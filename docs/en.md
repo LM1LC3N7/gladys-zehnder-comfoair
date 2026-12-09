@@ -186,3 +186,5 @@ Everything stays on your network: the integration only talks to the LAN C.
 
 Apache-2.0. Protocol logic ported from aiocomfoconnect (Michaël Arnauts,
 MIT): see `THIRD_PARTY_NOTICES.md`.
+
+Zehnder and its logo are trademarks of Zehnder Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zehnder Group AG.

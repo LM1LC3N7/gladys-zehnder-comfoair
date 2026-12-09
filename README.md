@@ -41,3 +41,5 @@ UDP discovery, session), `src/app.js` (lifecycle, model, states, commands),
 Apache-2.0 (`LICENSE`). The protocol is ported from
 [aiocomfoconnect](https://github.com/michaelarnauts/aiocomfoconnect) 0.3.4 by
 Michaël Arnauts (MIT): see `THIRD_PARTY_NOTICES.md`.
+
+Zehnder and its logo are trademarks of Zehnder Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zehnder Group AG.

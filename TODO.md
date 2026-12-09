@@ -72,6 +72,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official Zehnder logo (SVG listed as the organisation logo of https://www.zehndergroup.com, square red version) unmodified; /en/common/terms-of-use only has a general copyright clause and says the logos and brands are registered trademarks of Zehnder Group AG (no ban); holder Zehnder Group AG read there. Trademark notice added.
 - **Reference version 0.3.4**: the brief names aiocomfoconnect 0.3.4 (tag
   `v0.3.4`, commit `7359f81`, MIT); the repository has moved to 0.4.x since
   (tests, docs, a heartbeat when idle), the protocol parts used here are the

@@ -77,3 +77,5 @@ deadline nor when its option was switched off; the sensor values are read at
 their exact size (the data may be padded to 8 bytes); a keep-alive (time
 request) every 30 s must be answered within 10 s; the commands are decided
 on a fresh RMI read of the unit.
+
+Zehnder and its logo are trademarks of Zehnder Group AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Zehnder Group AG.
